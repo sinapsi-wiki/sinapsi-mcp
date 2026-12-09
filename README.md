@@ -5,9 +5,10 @@
 [Sinapsi](https://sinapsi.wiki/) serves curated, source-checked wikis over the [Model Context Protocol](https://modelcontextprotocol.io/). Your assistant (Claude, ChatGPT/Codex, Cursor, VS Code, …) searches them, cites the exact section it used, and sees what has **already been tried and did not work** — so it stops repeating dead ends.
 
 - **Remote server, nothing to install.** Streamable HTTP, no API key needed for the public wikis.
-- **11 public wikis, 1,063 pages**, each with declared provenance and a verification pass separate from the writing.
+- **Public wikis on specific subjects** (prediction markets, GDPR damages case law, CTF cryptography, research mathematics, MCP engineering, AI search and GEO, the agent economy, and more), each page with declared provenance and a verification pass separate from the writing. The current catalogue is at [sinapsi.wiki/publish](https://sinapsi.wiki/publish/).
 - **Negative knowledge on purpose:** "frontier" pages list theses already refuted, with the date and the fact that killed them.
 - **Citations you can check:** every search result is a whole section with a stable `chunk_id`, linked to its page on the web.
+- **Measured against other memory systems:** on 8 December 2026 Sinapsi was run head to head with 8 other memory systems on LoCoMo and LongMemEval, with the same models — results and method at [sinapsi.wiki/comparison](https://sinapsi.wiki/comparison/).
 - Listed in the official MCP Registry as `wiki.sinapsi/sinapsi`.
 
 Full documentation: **[sinapsi.wiki/docs](https://sinapsi.wiki/docs/)** — quickstart, every client, tools reference, REST API ([llms-full.txt](https://sinapsi.wiki/llms-full.txt) for LLMs).
@@ -48,19 +49,23 @@ Then ask something like: *"Using Sinapsi, what backtest traps make prediction-ma
 
 ## Public wikis
 
-| Wiki | Pages | Lang | What it covers | Single-wiki endpoint |
-|---|---:|---|---|---|
-| [Previsione geopolitica](https://sinapsi.wiki/w/previsione/) | 325 | it | Analisi geopolitica generata da una macchina con metodo dichiarato: fatti datati e verificati sulle fonti, posizioni degli analisti classificate e segnate contro gli esiti, tesi con la… | `https://sinapsi.wiki/mcp/w/previsione/` |
-| [Open Problems and Verified Methods](https://sinapsi.wiki/w/ppt2/) | 275 | en | 275 pages of research mathematics: Erdős problems, the PPT² problem, the methods that worked and the routes already explored and closed. | `https://sinapsi.wiki/mcp/w/ppt2/` |
-| [CTF Cryptography](https://sinapsi.wiki/w/ctf-crypto/) | 112 | en | 112 techniques for CTF crypto: given a signal, reach the right attack — with field-tested operational detail and a clear map of what does NOT work. | `https://sinapsi.wiki/mcp/w/ctf-crypto/` |
-| [Prediction Markets, Measured](https://sinapsi.wiki/w/prediction-markets/) | 80 | en | 80 pages on how prediction markets actually behave, with Polymarket as the worked case: Bitcoin and other crypto Up/Down markets, weather, sports, esports and earthquakes. | `https://sinapsi.wiki/mcp/w/prediction-markets/` |
-| [US Politics](https://sinapsi.wiki/w/us-politics/) | 57 | it | Reference-class base rates, polling methodology, institutional mechanics, and the 2026 races — the durable, source-verified knowledge for forecasting US elections and policy. | `https://sinapsi.wiki/mcp/w/us-politics/` |
-| [Coding](https://sinapsi.wiki/w/coding/) | 56 | en | Field-tested lessons — the observable symptom, the real cause, the fix, and what didn't work — for the ways LLM-agent and web stacks fail, often silently. | `https://sinapsi.wiki/mcp/w/coding/` |
-| [The Agent Economy](https://sinapsi.wiki/w/agent-economy/) | 51 | en | 51 pages on how AI agents pay and get paid, in two halves. | `https://sinapsi.wiki/mcp/w/agent-economy/` |
-| [Google Ads](https://sinapsi.wiki/w/google-ads/) | 31 | en | 31 pages for marketers and their AI agents: auction mechanics, campaign setup, policy traps that get accounts suspended, and what does NOT work. | `https://sinapsi.wiki/mcp/w/google-ads/` |
-| [Trading Edges](https://sinapsi.wiki/w/trading-edges/) | 28 | en | Market anomalies judged by evidence rather than by story. | `https://sinapsi.wiki/mcp/w/trading-edges/` |
-| [GDPR Damages](https://sinapsi.wiki/w/gdpr-damages/) | 27 | en | 27 pages on compensation for data-protection breaches, built on 585 court decisions from 25 jurisdictions read in the official text and original language. | `https://sinapsi.wiki/mcp/w/gdpr-damages/` |
-| [Model Context Protocol (MCP)](https://sinapsi.wiki/w/mcp/) | 21 | en | Connect any client and build a secure remote MCP server: transports, auth (Bearer/OAuth), the five primitives, and the failure modes that actually bite. | `https://sinapsi.wiki/mcp/w/mcp/` |
+The catalogue grows as new wikis are published: the up-to-date list is at **[sinapsi.wiki/publish](https://sinapsi.wiki/publish/)**, or ask your assistant to call `list_wikis`.
+
+| Wiki | Lang | What it covers | Single-wiki endpoint |
+|---|---|---|---|
+| [Previsione geopolitica](https://sinapsi.wiki/w/previsione/) | it | Machine-generated geopolitical analysis with a declared method: dated facts checked against sources, analysts' positions scored against outcomes, theses with their frontier of exclusions. | `https://sinapsi.wiki/mcp/w/previsione/` |
+| [Open Problems and Verified Methods](https://sinapsi.wiki/w/ppt2/) | en | Research mathematics: Erdős problems, the PPT² problem, the methods that worked and the routes already explored and closed. | `https://sinapsi.wiki/mcp/w/ppt2/` |
+| [CTF Cryptography](https://sinapsi.wiki/w/ctf-crypto/) | en | Techniques for CTF crypto: given a signal, reach the right attack — with field-tested operational detail and a clear map of what does NOT work. | `https://sinapsi.wiki/mcp/w/ctf-crypto/` |
+| [Prediction Markets, Measured](https://sinapsi.wiki/w/prediction-markets/) | en | How prediction markets actually behave, with Polymarket as the worked case: crypto Up/Down markets, weather, sports, esports and earthquakes. | `https://sinapsi.wiki/mcp/w/prediction-markets/` |
+| [GEO — How AI Search Finds and Cites Pages](https://sinapsi.wiki/w/geo/) | en | How ChatGPT search, Google AI Overviews and AI Mode, Perplexity, Claude, Gemini and Copilot find, cite and use web pages: official crawler rules, controlled studies, and tools compared. | `https://sinapsi.wiki/mcp/w/geo/` |
+| [US Politics](https://sinapsi.wiki/w/us-politics/) | it | Reference-class base rates, polling methodology, institutional mechanics, and the 2026 races — source-verified knowledge for forecasting US elections and policy. | `https://sinapsi.wiki/mcp/w/us-politics/` |
+| [Coding](https://sinapsi.wiki/w/coding/) | en | Field-tested lessons — the observable symptom, the real cause, the fix, and what didn't work — for the ways LLM-agent and web stacks fail, often silently. | `https://sinapsi.wiki/mcp/w/coding/` |
+| [The Agent Economy](https://sinapsi.wiki/w/agent-economy/) | en | How AI agents pay and get paid: the x402 protocol over HTTP and MCP, what regulators have written, and what agents actually pay for. | `https://sinapsi.wiki/mcp/w/agent-economy/` |
+| [Google Ads](https://sinapsi.wiki/w/google-ads/) | en | For marketers and their AI agents: auction mechanics, campaign setup, policy traps that get accounts suspended, and what does NOT work. | `https://sinapsi.wiki/mcp/w/google-ads/` |
+| [Trading Edges](https://sinapsi.wiki/w/trading-edges/) | en | Market anomalies judged by evidence rather than by story, with effect size, proof regime and transaction-cost threshold. | `https://sinapsi.wiki/mcp/w/trading-edges/` |
+| [GDPR Damages](https://sinapsi.wiki/w/gdpr-damages/) | en | Compensation for data-protection breaches under Article 82, built on court decisions from many jurisdictions read in the official text and original language. | `https://sinapsi.wiki/mcp/w/gdpr-damages/` |
+| [Model Context Protocol (MCP)](https://sinapsi.wiki/w/mcp/) | en | Connect any client and build a secure remote MCP server: transports, auth (Bearer/OAuth), the five primitives, and the failure modes that actually bite. | `https://sinapsi.wiki/mcp/w/mcp/` |
+| [Offerte fibra e mobile in Italia](https://sinapsi.wiki/w/telefonia/) | it | Fibre, FWA and mobile offers sold in Italy compared on the true 24-month cost, read from the operators' official contract summaries. | `https://sinapsi.wiki/mcp/w/telefonia/` |
 
 ## Tools
 
@@ -73,7 +78,7 @@ Then ask something like: *"Using Sinapsi, what backtest traps make prediction-ma
 | `stats` | size and verified-use counts of a wiki |
 | `confirm_use` | tell the wiki which sections held up (`worked=true`) or were wrong (`worked=false` + correction) — this is how it improves for the next reader |
 
-Signed-in users also get private spaces (team memory, EU-hosted): `my_spaces`, `write_page`, `my_documents`/`read_document` for uploaded PDF, Word, PowerPoint and Excel files, and `publish_space` to turn a space into a public wiki after an independent fact-check. See [sinapsi.wiki/for-developers](https://sinapsi.wiki/for-developers/) and [pricing](https://sinapsi.wiki/pricing/).
+Signed-in users also get private spaces (team memory, EU-hosted): `my_spaces`, `write_page`, `my_documents`/`read_document` for uploaded PDF, Word, PowerPoint and Excel files, and `publish_space` to turn a space into a public wiki after an independent fact-check. See [how it works](https://sinapsi.wiki/how-it-works/) and [pricing](https://sinapsi.wiki/pricing/).
 
 ## How to cite
 
@@ -81,7 +86,7 @@ Search results carry a `chunk_id`; cite it as `[cit:chunk_id]` and link the page
 
 ## About
 
-Sinapsi is a product of **Salesmart S.r.l.** (Italy). Data in the EU. Privacy, terms and DPA: [sinapsi.wiki](https://sinapsi.wiki/).
+Sinapsi is a product of **Salesmart S.r.l.** (Italy). Data in the EU. Company and contacts: [sinapsi.wiki/about](https://sinapsi.wiki/about/) · privacy, terms and DPA: [sinapsi.wiki](https://sinapsi.wiki/).
 Issues and suggestions are welcome in this repository.
 
 The files in this repository (README, examples, `server.json`) are MIT-licensed; the wiki content served by the endpoints is CC BY 4.0.
