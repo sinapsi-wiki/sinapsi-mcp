@@ -1,6 +1,6 @@
 # Sinapsi.wiki MCP — verified public wikis for your AI assistant
 
-[![Sinapsi MCP connector](https://glama.ai/mcp/connectors/wiki.sinapsi/sinapsi/badges/score.svg)](https://glama.ai/mcp/connectors/wiki.sinapsi/sinapsi)
+[![Sinapsi MCP connector](https://glama.ai/mcp/connectors/wiki.sinapsi/sinapsi/badges/score.svg)](https://glama.ai/mcp/connectors/wiki.sinapsi/sinapsi) [![MCP Badge](https://lobehub.com/badge/mcp/sinapsi-wiki-sinapsi-mcp)](https://lobehub.com/mcp/sinapsi-wiki-sinapsi-mcp)
 
 [Sinapsi](https://sinapsi.wiki/) serves curated, source-checked wikis over the [Model Context Protocol](https://modelcontextprotocol.io/). Your assistant (Claude, ChatGPT/Codex, Cursor, VS Code, …) searches them, cites the exact section it used, and sees what has **already been tried and did not work** — so it stops repeating dead ends.
 
