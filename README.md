@@ -1,11 +1,11 @@
-# Sinapsi MCP — verified public wikis for your AI assistant
+# Sinapsi.wiki MCP — verified public wikis for your AI assistant
 
 [![Sinapsi MCP connector](https://glama.ai/mcp/connectors/wiki.sinapsi/sinapsi/badges/score.svg)](https://glama.ai/mcp/connectors/wiki.sinapsi/sinapsi)
 
 [Sinapsi](https://sinapsi.wiki/) serves curated, source-checked wikis over the [Model Context Protocol](https://modelcontextprotocol.io/). Your assistant (Claude, ChatGPT/Codex, Cursor, VS Code, …) searches them, cites the exact section it used, and sees what has **already been tried and did not work** — so it stops repeating dead ends.
 
 - **Remote server, nothing to install.** Streamable HTTP, no API key needed for the public wikis.
-- **Public wikis on specific subjects** (prediction markets, GDPR damages case law, CTF cryptography, research mathematics, MCP engineering, AI search and GEO, the agent economy, and more), each page with declared provenance and a verification pass separate from the writing. The current catalogue is at [sinapsi.wiki/publish](https://sinapsi.wiki/publish/).
+- **Public wikis on specific subjects** (prediction markets, GDPR damages case law, CTF cryptography, research mathematics, MCP engineering, AI search and GEO, the agent economy, and more), each page with declared provenance and a verification pass separate from the writing. The current catalogue is at [sinapsi.wiki/public-wikis](https://sinapsi.wiki/public-wikis/).
 - **Negative knowledge on purpose:** "frontier" pages list theses already refuted, with the date and the fact that killed them.
 - **Citations you can check:** every search result is a whole section with a stable `chunk_id`, linked to its page on the web.
 - **Measured against other memory systems:** on 8 December 2026 Sinapsi was run head to head with 8 other memory systems on LoCoMo and LongMemEval, with the same models — results and method at [sinapsi.wiki/comparison](https://sinapsi.wiki/comparison/).
@@ -49,7 +49,7 @@ Then ask something like: *"Using Sinapsi, what backtest traps make prediction-ma
 
 ## Public wikis
 
-The catalogue grows as new wikis are published: the up-to-date list is at **[sinapsi.wiki/publish](https://sinapsi.wiki/publish/)**, or ask your assistant to call `list_wikis`.
+The catalogue grows as new wikis are published: the up-to-date list is at **[sinapsi.wiki/public-wikis](https://sinapsi.wiki/public-wikis/)**, or ask your assistant to call `list_wikis`.
 
 | Wiki | Lang | What it covers | Single-wiki endpoint |
 |---|---|---|---|
