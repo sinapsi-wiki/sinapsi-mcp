@@ -8,8 +8,9 @@
 - **Public wikis on specific subjects** (prediction markets, GDPR damages case law, CTF cryptography, research mathematics, MCP engineering, AI search and GEO, the agent economy, and more), each page with declared provenance and a verification pass separate from the writing. The current catalogue is at [sinapsi.wiki/public-wikis](https://sinapsi.wiki/public-wikis/).
 - **Negative knowledge on purpose:** "frontier" pages list theses already refuted, with the date and the fact that killed them.
 - **Citations you can check:** every search result is a whole section with a stable `chunk_id`, linked to its page on the web.
-- **Measured against other memory systems:** on 8 December 2026 Sinapsi was run head to head with 8 other memory systems on LoCoMo and LongMemEval, with the same models — results and method at [sinapsi.wiki/comparison](https://sinapsi.wiki/comparison/).
+- **Measured against other memory systems:** run head to head with 8 other memory systems on LoCoMo and LongMemEval with the same models, remeasured on 13 December 2026: results and method at [sinapsi.wiki/comparison](https://sinapsi.wiki/comparison/).
 - Listed in the official MCP Registry as `wiki.sinapsi/sinapsi`.
+- **Python and TypeScript SDK:** `pip install sinapsi` or `npm install @sinapsi-wiki/sdk`, see [sinapsi-wiki/sinapsi-sdk](https://github.com/sinapsi-wiki/sinapsi-sdk).
 
 Full documentation: **[sinapsi.wiki/docs](https://sinapsi.wiki/docs/)** — quickstart, every client, tools reference, REST API ([llms-full.txt](https://sinapsi.wiki/llms-full.txt) for LLMs).
 
